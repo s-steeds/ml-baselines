@@ -1,6 +1,8 @@
 # ml-baselines
 
 A machine learning library for the estimation of greenhouse gas baseline timeseries from high-frequency observations.
+this is now sandy's repo!
+this readme needs updating
 
 ## Setup
 
